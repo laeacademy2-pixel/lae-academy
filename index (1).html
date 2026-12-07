@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="LAE Academy offers practical beginner-friendly training in AI-powered content creation, social media growth and online monetization.">
+<title>LAE Academy | Learn Skills. Build Income.</title>
+<style>
+:root{--navy:#102C46;--gold:#F4C76B;--green:#20A67A;--ink:#172536;--muted:#617184;--paper:#fff;--pale:#f4f7fa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:#fff;padding:17px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:.3px}
+.logo{height:46px;width:46px;border-radius:12px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:18px}
+.brand small{display:block;color:var(--gold);font-size:11px;font-weight:600;letter-spacing:1px}
+.navlinks{display:flex;align-items:center;gap:22px;font-size:14px}
+.navlinks a{text-decoration:none;color:#e9eef4}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;text-decoration:none;padding:12px 20px;border-radius:9px;border:0}
+.btn:hover{filter:brightness(.96);transform:translateY(-1px)}
+.hero{background:linear-gradient(115deg,rgba(16,44,70,.98),rgba(16,44,70,.88)),radial-gradient(circle at 85% 20%,#35617e,transparent 40%);color:white;padding:82px 0 76px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}
+.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.08;margin:14px 0 20px;letter-spacing:-1.4px}
+.hero p{font-size:18px;color:#e2eaf1;max-width:650px;margin:0 0 28px}
+.hero-note{font-size:13px!important;color:#c7d4df!important;margin-top:16px!important}
+.hero-card{background:#fff;color:var(--ink);padding:28px;border-radius:18px;box-shadow:0 20px 55px #071b2b55}
+.hero-card h3{margin:0 0 14px;color:var(--navy);font-size:20px}
+.skill-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.skill{background:var(--pale);padding:13px;border-radius:10px;font-weight:700;font-size:14px}
+.skill span{display:block;font-size:22px;margin-bottom:3px}
+section{padding:68px 0}.section-head{text-align:center;max-width:760px;margin:0 auto 35px}
+.kicker{color:var(--green);font-size:12px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}
+h2{font-size:clamp(27px,3.5vw,38px);line-height:1.2;color:var(--navy);margin:9px 0 12px}
+.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{border:1px solid #e4eaf0;border-radius:15px;padding:24px;background:#fff}
+.card .ico{font-size:28px}.card h3{color:var(--navy);margin:10px 0 7px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+.soft{background:var(--pale)}
+.platforms{display:flex;justify-content:center;flex-wrap:wrap;gap:13px;margin-top:26px}
+.platform{background:white;border:1px solid #e0e7ee;border-radius:999px;padding:11px 18px;font-weight:750;color:var(--navy)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.panel{background:#fff;border:1px solid #e3eaf0;border-radius:16px;padding:26px}
+.panel h3{color:var(--navy);margin:0 0 14px}
+ul.clean{padding-left:20px;margin:0;color:var(--muted)}ul.clean li{padding:5px 0}
+.notice{background:#fff8e8;border-left:4px solid var(--gold);padding:17px 19px;border-radius:8px;color:#55451f;font-size:14px;margin-top:20px}
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.step{background:white;border-radius:14px;padding:20px;border:1px solid #e4eaf0}
+.step:before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:32px;height:32px;background:var(--gold);color:var(--navy);font-weight:900;border-radius:50%;margin-bottom:12px}
+.step h3{font-size:16px;color:var(--navy);margin:0 0 6px}.step p{font-size:13px;color:var(--muted);margin:0}
+.faq{max-width:850px;margin:auto}.faq details{padding:17px 0;border-bottom:1px solid #e3eaf0}.faq summary{font-weight:800;color:var(--navy);cursor:pointer}.faq p{color:var(--muted);margin:10px 0 0}
+.cta{background:var(--navy);color:white;text-align:center;padding:55px 0}.cta h2{color:white}.cta p{color:#d8e2eb;max-width:660px;margin:0 auto 23px}
+footer{background:#0a2034;color:#c7d3de;padding:24px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.disclaimer{font-size:12px;color:#aebdca;margin-top:14px}
+@media(max-width:800px){.hero-grid,.two-col{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.navlinks{display:none}.hero{padding:60px 0}}
+@media(max-width:520px){.cards,.steps{grid-template-columns:1fr}.hero-card{padding:20px}section{padding:52px 0}.hero p{font-size:16px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top"><span class="logo">LAE</span><span>LAE ACADEMY<small>LEARN SKILLS. BUILD INCOME.</small></span></a>
+  <nav class="navlinks"><a href="#training">What you'll learn</a><a href="#platforms">Platforms</a><a href="#how">How it works</a><a href="#faq">FAQs</a></nav>
+  <a class="btn whatsapp-link" href="#contact">Talk to us</a>
+ </div>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">Practical digital skills for beginners</div>
+   <h1>Learn AI. Create Content. Build Online Income.</h1>
+   <p>Build practical skills in AI-powered content creation, video production and social media. Learn how to create and manage your own online content platforms and understand how monetization works.</p>
+   <a class="btn whatsapp-link" href="#contact">Ask about the training</a>
+   <p class="hero-note">No previous experience required. Bring curiosity, access to a smartphone or computer, and a willingness to practise.</p>
+  </div>
+  <div class="hero-card">
+   <h3>Skills you'll explore</h3>
+   <div class="skill-list">
+    <div class="skill"><span>🤖</span>AI tools</div><div class="skill"><span>🎨</span>Animation</div>
+    <div class="skill"><span>✍️</span>Content creation</div><div class="skill"><span>🎬</span>Video editing</div>
+    <div class="skill"><span>📱</span>Social media</div><div class="skill"><span>📈</span>Audience growth</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="training">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">What we teach</div><h2>Practical skills, from ideas to publishing</h2><p>LAE Academy is designed to help beginners understand the content-creation process and learn how to apply digital tools step by step.</p></div>
+  <div class="cards">
+   <article class="card"><div class="ico">🤖</div><h3>AI tools and workflows</h3><p>Understand useful AI tools and how to use them to research, plan and support your content projects.</p></article>
+   <article class="card"><div class="ico">💡</div><h3>Ideas, niches and scripts</h3><p>Explore content topics, understand audiences, develop ideas and prepare scripts and storylines.</p></article>
+   <article class="card"><div class="ico">🎨</div><h3>Images and animation</h3><p>Learn approaches to creating visual content, illustrations and animations with digital tools.</p></article>
+   <article class="card"><div class="ico">🎬</div><h3>Video creation and editing</h3><p>Understand voiceovers, clips, sound, editing, captions and how to assemble finished videos.</p></article>
+   <article class="card"><div class="ico">📲</div><h3>Platform setup and publishing</h3><p>Learn the basics of setting up, managing and publishing content on social media channels.</p></article>
+   <article class="card"><div class="ico">📊</div><h3>Audience growth and analytics</h3><p>Explore consistency, audience engagement and the information platforms provide about performance.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="platforms" class="soft">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Where you can apply the skills</div><h2>Learn about major content platforms</h2><p>Training will introduce platform use and content strategies. The platforms covered in practice may depend on the course plan and current platform rules.</p>
+   <div class="platforms"><span class="platform">YouTube</span><span class="platform">Facebook</span><span class="platform">TikTok</span><span class="platform">Instagram</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="monetization">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Monetization education</div><h2>Understand how online monetization works</h2><p>Creating content is one part of the journey. It is also important to understand platform eligibility, available income routes and payment processes.</p></div>
+  <div class="two-col">
+   <div class="panel"><h3>Topics we'll explore</h3><ul class="clean"><li>How creator monetization programmes work.</li><li>Eligibility rules and audience requirements.</li><li>Different ways creators may earn from content.</li><li>Payment setup, payout methods and withdrawal basics.</li><li>Why platform policies and country availability matter.</li></ul></div>
+   <div class="panel"><h3>Important to understand</h3><p style="color:var(--muted);margin:0">Monetization is not automatic. Each platform has its own requirements, and eligibility, features and payment options can change. Results depend on many factors, including content quality, audience response and consistency. LAE Academy does not guarantee views, monetization approval or income.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="soft" id="outcomes">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Learning goals</div><h2>What you'll work towards</h2><p>The aim is to help you understand and practise a complete content workflow.</p></div>
+  <div class="cards">
+   <article class="card"><h3>Plan a content channel</h3><p>Choose a topic, identify an audience and plan the kind of content you want to make.</p></article>
+   <article class="card"><h3>Create and publish</h3><p>Use suitable tools to develop, edit and publish content on selected platforms.</p></article>
+   <article class="card"><h3>Manage and improve</h3><p>Review performance, learn from audience feedback and understand monetization requirements.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="how">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Getting started</div><h2>How to learn more and get started</h2><p>We will explain the course structure and arrangements before you decide whether to register.</p></div>
+  <div class="steps">
+   <div class="step"><h3>Contact us</h3><p>Send LAE Academy a WhatsApp message with your questions.</p></div>
+   <div class="step"><h3>Review the details</h3><p>Ask about the syllabus, training format, duration, fees and requirements.</p></div>
+   <div class="step"><h3>Decide if it suits you</h3><p>Take time to understand what is included before making a commitment.</p></div>
+   <div class="step"><h3>Registration guidance</h3><p>If you choose to proceed, we'll explain the registration and payment steps.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="soft" id="requirements">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">What you need</div><h2>Begin with the basics</h2><p>You do not need to be an expert before starting.</p></div>
+  <div class="cards">
+   <article class="card"><div class="ico">📱</div><h3>Smartphone or computer</h3><p>A device you can use to access learning materials and practise.</p></article>
+   <article class="card"><div class="ico">🌐</div><h3>Internet access</h3><p>Access to the internet for tools, platforms and online learning activities.</p></article>
+   <article class="card"><div class="ico">🌱</div><h3>Willingness to practise</h3><p>Curiosity, patience and a commitment to learn and apply the skills.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="fees">
+ <div class="wrap two-col">
+  <div><div class="kicker">Course details</div><h2>Get the full course information</h2><p style="color:var(--muted)">Course duration, training format, fees, payment arrangements and registration details should be confirmed directly with LAE Academy before you enrol.</p></div>
+  <div class="panel"><h3>Ask us before registering</h3><ul class="clean"><li>What is the complete course syllabus?</li><li>How long does the training take?</li><li>How are lessons delivered and supported?</li><li>What is the total fee and what does it cover?</li><li>What are the registration and payment steps?</li></ul><p style="margin:18px 0 0"><a class="btn whatsapp-link" href="#contact">Request course details</a></p></div>
+ </div>
+</section>
+
+<section id="faq" class="soft">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Frequently asked questions</div><h2>Things you may want to know</h2></div>
+  <div class="faq">
+   <details><summary>Do I need previous experience with AI?</summary><p>No. The training is intended for beginners and starts with foundational concepts. You will still need to practise to build confidence.</p></details>
+   <details><summary>Do I need a laptop?</summary><p>A smartphone or computer is a starting requirement. Some tasks may be easier on a computer, depending on the tools used.</p></details>
+   <details><summary>Will I earn money immediately?</summary><p>No income or monetization approval is guaranteed. Building an audience and meeting platform requirements takes time, effort and consistency.</p></details>
+   <details><summary>Will I learn how platforms pay creators?</summary><p>Yes. The training covers how monetization requirements and payment processes work, including why rules can differ by platform and country.</p></details>
+   <details><summary>How do I find out the fees and duration?</summary><p>Contact LAE Academy on WhatsApp and ask for the current course outline, duration, fees and registration details before deciding.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="cta" id="contact">
+ <div class="wrap">
+  <div class="eyebrow">Have questions?</div><h2>Talk to LAE Academy</h2>
+  <p>Ask about the course content, requirements, duration, fees and registration. Get the information you need before making your decision.</p>
+  <a class="btn whatsapp-link" href="https://wa.me/message/RVKETC3ILYEED1" target="_blank" rel="noopener">Contact us on WhatsApp</a>
+ </div>
+</section>
+</main>
+<footer><div class="wrap foot"><span><strong>LAE ACADEMY</strong> · Learn Skills. Build Income.</span><span>Practical digital skills for beginners.</span></div></footer>
+<script>
+/* Replace this value with the WhatsApp Business short link before publishing. */
+const WHATSAPP_SHORT_LINK = "https://wa.me/message/RVKETC3ILYEED1";
+document.querySelectorAll(".whatsapp-link").forEach(link=>{
+  if(WHATSAPP_SHORT_LINK.startsWith("https://") || WHATSAPP_SHORT_LINK.startsWith("http://")){
+    link.href = WHATSAPP_SHORT_LINK;
+    link.target = "_blank";
+    link.rel = "noopener";
+  } else if(link.getAttribute("href")==="#contact"){
+    link.href="#contact";
+  }
+});
+</script>
+</body>
+</html>
